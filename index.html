@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        
+        <!-- Task 3 and Task 7 CSS -->
+
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="extra-animation.css">
+        <meta name="Viewport of Cognifyz Techology" content="width=device-width, initial-scale=1.0">
+        <title>Cognifyz Front-End project</title>
+    </head>
+
+        <body>
+
+            <!-- Task 1 : Basic HTML Page -->
+
+            <!-- Task 2 : Styling with Inline CSS -->
+
+            <header>
+            <h1 style=" color: #2c59c9; font-size: 40px; background-color: #1d1e2e; text-align: center; padding:20px; border:2px solid #52546b;">Welcome to Cognifyz Technology Web Page</h1>
+            </header>
+
+            <!-- Task 7 : Component-Based Styling (Bootstrap) -->
+
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                <div class="container">
+                    <a class="navbar-brand fw-bold" href="#">Cognifyz Tech</a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarMenu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="#Sample Image">Sample Image</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#About this Page">About this Page</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#apiSection">API Fetched Data</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contactFormSection">Contact Form</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Task 3 : Responsive Design -->
+            
+            <section id="image" class="container mt-4">
+            <h2 class="text-primary mb-3" style="color:#2c59c9; font-size: 28px;" >Sample Image</h2>
+            <div class="text-center">
+            <img src="https://cognifyz.com/wp-content/uploads/2025/09/Untitled-design-22.webp" alt="sample imagae" class="img-thumbnail rounded" width="300" height="250" style="display:block; margin-left:auto; margin-right:auto; border-radius:10px; border:2px solid #52546b; ">
+            </div>
+            </section>
+
+            <section id="About this Page" class="container mt-5">
+            <h2 class="text-primary mb-3" style="color:#2c59c9; font-size: 28px;">About this Page</h2>
+            <div class="card p-4 shadow-sm">
+            <p>Cognifyz Technology is an IT solution company offering services in Artificial Intelligence, Machine Learning, Data Analytics, Web & App Development, and Digital Marketing.</p>
+            <p>The company provides smart tools and technology solution that help businesses automate processes, enhance customer engagement, improve operational efficiency, and make data-driven decisions.</p>
+            <p>They also offer internship and skill-development programs for students in areas like web development, data science, and AI/ML, helping learners gain practical experience and build industry-relevent skills.</p>
+            <p>Additionally, Cognifyz works with busniesses of different sizes, providing customized digital solution to support growth and digital transformation.</p>
+            </section>
+
+            <!-- Task 5 : API Integration -->
+
+            <section id="apiSection" class="container mt-5">
+                <h2 class="text-primary mb-3" style="color:#2c59c9; font-size: 28px;">API Fetched Data</h2>
+                <div id="apiData" class="p-4 bg-white border rounded shadow-sm text-center" style="text-align:center; padding:20px;">
+                    <p>Loading data...</p>
+                </div>
+            </section>
+
+            <!-- Task 4 : Interactive Button -->
+
+            <div style="text-align: center; margin:20px;">
+                <button id="colorBtn" style="padding: 9px 15px; font-size:13px; border-radius:10px; cursor: pointer;">Change background Color</button>
+            </div>
+
+            <!-- Task 6 : Form styling with Validation -->
+
+            <section id="contactFormSection" class="container mt-5 mb-5">
+                <h2 class="text-primary mb-3" style="color:#2c59c9; font-size: 28px;">Contact Form</h2>
+
+                <div class="card p-4 shadow-sm">
+                <form id="contactForm" style="padding:20px;">
+                    <div class="mb-3">
+                    <label class="form-label">Name: </label><br>
+                    <input type="text" id="name" class="form-control" placeholder="Enter you name"><br><br>
+                    </div>
+
+                    <div class="mb-3">
+                    <label class="form-label">Email: </label><br>
+                    <input type="email" id="email" class="form-control" placeholder="Enter your email"><br><br>
+                    </div>
+
+                    <div class="mb-3">
+                    <label class="form-label">Message: </label><br>
+                    <textarea id="message" class="form-control" placeholder="Enter your message" rows="4" cols="30"></textarea><br><br>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary px-4" style="padding:9px 15px; font-size: 13px; border-radius: 10px; cursor: pointer;">Submit</button>
+
+                    <p id="formError" class="text-danger mt-2" style="color:red; margin-top: 10px;"></p>
+                    <p id="formSuccess" class="text-success mt-2" style="color:green; margin-top: 10px;"></p>
+                </form>
+            </section>
+
+            <!-- Task 8 : CSS Preprocessing using SASS -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+        <script src="auto-bg-animation.js"></script> 
+        </body>
+        </html>
